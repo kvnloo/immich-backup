@@ -177,6 +177,7 @@ void main() {
 
       verify(() => apiRepository.stack(['remote', 'previous'])).called(1);
       verify(() => mocks.localAsset.repo.updatePreviousChecksum('local', 'srv')).called(1);
+      verifyNever(() => mocks.localAsset.repo.updateHashes(any()));
     });
   });
 }

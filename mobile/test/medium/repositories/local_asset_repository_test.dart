@@ -651,4 +651,30 @@ void main() {
       expect(await sut.getPreviousRemoteId(untouched.id), isNull);
     });
   });
+
+  group('updatePreviousChecksum', () {
+    test('fills a missing checksum with the uploaded one', () async {
+      final asset = await ctx.newLocalAsset(checksumOption: const Option.none());
+
+      await sut.updatePreviousChecksum(asset.id, 'srv');
+
+      final updated = await (ctx.db.select(
+        ctx.db.localAssetEntity,
+      )..where((row) => row.id.equals(asset.id))).getSingle();
+      expect(updated.checksum, 'srv');
+      expect(updated.previousChecksum, 'srv');
+    });
+
+    test('keeps an existing checksum and only replaces the previous one', () async {
+      final asset = await ctx.newLocalAsset(checksum: 'local', previousChecksum: 'old');
+
+      await sut.updatePreviousChecksum(asset.id, 'srv');
+
+      final updated = await (ctx.db.select(
+        ctx.db.localAssetEntity,
+      )..where((row) => row.id.equals(asset.id))).getSingle();
+      expect(updated.checksum, 'local');
+      expect(updated.previousChecksum, 'srv');
+    });
+  });
 }

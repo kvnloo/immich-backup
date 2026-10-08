@@ -212,7 +212,8 @@ class AssetService {
         await _apiRepository.stack([remoteId, previousId]);
       }
     } finally {
-      // the upload went through even when the stack call did not, so this version is the new base
+      // the upload went through even when the stack call did not, so this version is the new base.
+      // one statement keeps previous_checksum and the not-yet-known checksum in sync.
       await _localRepository.updatePreviousChecksum(localId, uploadedChecksum);
     }
   }
