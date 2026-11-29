@@ -56,6 +56,8 @@ rav1d = { version = "1.1.1", git = "https://github.com/memorysafety/rav1d", rev 
     "bitdepth_8",
     "bitdepth_16",
 ] }
+# For the DNG gain table map, which no release has yet.
+rawler = { git = "https://github.com/dnglab/dnglab", rev = "e3f7cded75f550efe4432ec99080464952d5bb16", default-features = false }
 rayon = { version = "1.11", default-features = false }
 rs-vips = { version = "0.7", default-features = false }
 yuv = { version = "0.8", default-features = false, features = [
