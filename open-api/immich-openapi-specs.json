@@ -380,6 +380,7 @@
         "x-immich-state": "Alpha"
       },
       "put": {
+        "deprecated": true,
         "description": "Update the system configuration with a new system configuration.",
         "operationId": "updateAdminConfig",
         "parameters": [],
@@ -418,7 +419,8 @@
         ],
         "summary": "Update the system configuration",
         "tags": [
-          "Config (admin)"
+          "Config (admin)",
+          "Deprecated"
         ],
         "x-immich-admin-only": true,
         "x-immich-history": [
@@ -429,10 +431,14 @@
           {
             "state": "Alpha",
             "version": "v3.2.0"
+          },
+          {
+            "state": "Deprecated",
+            "version": "v4.0.0"
           }
         ],
         "x-immich-permission": "adminConfig.update",
-        "x-immich-state": "Alpha"
+        "x-immich-state": "Deprecated"
       }
     },
     "/admin/config/defaults": {
