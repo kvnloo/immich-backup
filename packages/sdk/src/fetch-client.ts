@@ -722,7 +722,7 @@ export type AppriseNotificationsResponse = {
     albumUpdate: boolean;
     /** Whether Apprise notifications are enabled */
     enabled: boolean;
-    /** Tag to notify in that configuration; empty notifies its untagged services */
+    /** Tag to notify in that configuration */
     tag: string;
     /** Apprise URLs to notify */
     urls: string[];
@@ -821,7 +821,7 @@ export type AppriseNotificationsUpdate = {
     albumUpdate?: boolean;
     /** Whether Apprise notifications are enabled */
     enabled?: boolean;
-    /** Tag to notify in that configuration; empty notifies its untagged services */
+    /** Tag to notify in that configuration */
     tag?: string;
     /** Apprise URLs to notify */
     urls?: string[];
