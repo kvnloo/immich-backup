@@ -14,6 +14,7 @@ config_roots = [
   "machine-learning",
   "native",
 ]
+lockfile = true
 
 [tools]
 node = "26.13.1"
