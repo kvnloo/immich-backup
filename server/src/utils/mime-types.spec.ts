@@ -157,7 +157,7 @@ describe('mimeTypes', () => {
   });
 
   describe('animated image', () => {
-    for (const img of ['a.avif', 'a.gif', 'a.webp']) {
+    for (const img of ['a.avif', 'a.gif', 'a.jxl', 'a.webp']) {
       it('should identify animated image mime types as such', () => {
         expect(mimeTypes.isPossiblyAnimatedImage(img)).toBeTruthy();
       });
