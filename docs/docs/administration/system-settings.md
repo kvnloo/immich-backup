@@ -24,14 +24,13 @@ You can always use the [Server CLI](/administration/server-commands) to re-enabl
 
 ## Image settings (thumbnails and previews)
 
-- Thumbnails - Used in the main timeline.
-- Previews - Used in the asset viewer.
+Immich generates a blurred placeholder (ThumbHash), a thumbnail for the timeline and a preview for the asset viewer. By default, thumbnails use WebP and previews use JPEG.
 
-By default Immich creates 3 thumbnails for each asset,
-Blurred (thumbhash) , Small - thumbnails (WebP) , and Large - previews (JPEG/WebP), using these settings you can change the quality for the thumbnails and previews files that are created.
+You can choose JPEG, WebP or JPEG XL (JXL) separately for thumbnails, previews and optional full-size images. These settings leave your original files unchanged.
 
-**Thumbnail format**  
-Allows you to choose the type of format you want for the Thumbnail images, WebP produces smaller files than JPEG, but is slower to encode.
+:::note
+You can keep JPEG XL originals and use the default thumbnail and preview formats. Before choosing JPEG XL for generated images, check that the browsers and apps you use can display it, including those used by people you share albums with.
+:::
 
 :::tip
 You can read in detail about the advantages and disadvantages of using WebP over JPEG on [Adobe's website](https://www.adobe.com/creativecloud/file-types/image/raster/webp-file.html)
@@ -39,9 +38,6 @@ You can read in detail about the advantages and disadvantages of using WebP over
 
 **Thumbnail resolution**  
 Used when viewing groups of photos (main timeline, album view, etc.). Higher resolutions can preserve more detail but take longer to encode, have larger file sizes, and can reduce app responsiveness.
-
-**Preview format**  
-Allows you to choose the type of format you want for the Preview images, WebP produces smaller files than JPEG, but is slower to encode.
 
 **Preview resolution**  
 Used when viewing a single photo and for machine learning. Higher resolutions can preserve more detail but take longer to encode, have larger file sizes, and can reduce app responsiveness.
