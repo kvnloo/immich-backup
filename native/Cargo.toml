@@ -16,7 +16,7 @@ license = "AGPL-3.0-only"
 cbindgen = { version = "0.29", default-features = false }
 jni = { version = "0.22", default-features = false }
 # For tone mapping from a peak, which no release has yet.
-jxl = { git = "https://github.com/libjxl/jxl-rs", rev = "0ee37c8edbdae88c3d3e523e663f2e864ff1257d", default-features = false, features = [
+jxl = { git = "https://github.com/libjxl/jxl-rs", rev = "183b96192edcc6ae24903252da94398b5c9f9233", default-features = false, features = [
     "avx512",
     "neon",
 ] }
